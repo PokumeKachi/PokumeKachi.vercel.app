@@ -9,7 +9,11 @@
     });
 
     function formatDate(date: string): string {
-        const parsed = new Date(`${date}T00:00:00Z`);
+        const [datePart, timePart] = date.split(" ");
+
+        const parsed = new Date(
+            timePart ? `${datePart}T${timePart}Z` : `${datePart}T00:00:00Z`,
+        );
 
         if (Number.isNaN(parsed.getTime())) return date;
 
