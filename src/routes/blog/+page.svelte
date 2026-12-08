@@ -25,17 +25,15 @@
     {#each data.posts as post (post.slug)}
         <a href={`/blog/${post.slug}`}>
             <article>
-                <p>
-                    {#if post.description}
-                        {post.description}
-                    {/if}
-                    {#if post.date}
-                        {post.description ? "-" : ""}
-                        <time datetime={post.date}>
-                            {formatDate(post.date)}
-                        </time>
-                    {/if}
-                </p>
+                {#if post.description}
+                    {post.description}
+                {/if}
+                {#if post.date}
+                    {post.description ? "-" : ""}
+                    <time datetime={post.date}>
+                        {formatDate(post.date)}
+                    </time>
+                {/if}
             </article>
         </a>
     {/each}

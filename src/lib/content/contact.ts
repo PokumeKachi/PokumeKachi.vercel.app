@@ -1,12 +1,14 @@
-export const projects = [
+export const contacts = [
     {
-        slug: "ybiau",
-        name: "ybiau",
-        url: "https://ybiau.vercel.app",
+        name: "GitHub",
+        url: "https://github.com/PokumeKachi",
     },
     {
-        slug: "loimon",
-        name: "Lối Mòn",
-        url: "https://loimon.vercel.app",
+        name: "Discord",
+        url: "https://discord.com/users/1401468404367491135",
     },
-];
+    {
+        name: "Instagram",
+        url: "https://www.instagram.com/kachiyes",
+    },
+] as const;
