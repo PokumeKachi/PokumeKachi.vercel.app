@@ -6,7 +6,7 @@
 <header class="container">
     <nav aria-label="Primary">
         <ul>
-            {#each HEADER_LINKS.slice(0) as [label, href]}
+            |{#each HEADER_LINKS.slice(0) as [label, href]}
                 <li>
                     <a
                         {href}
@@ -22,7 +22,7 @@
                             {label}
                         {/if}
                     </a>
-                </li>
+                </li>|
             {/each}
         </ul>
     </nav>
