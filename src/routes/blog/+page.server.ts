@@ -1,4 +1,4 @@
-import { posts } from "$lib/content/blogs";
+import { posts } from "./blogs";
 
 import type { PageServerLoad } from "./$types";
 

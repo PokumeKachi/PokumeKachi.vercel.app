@@ -17,17 +17,10 @@
     }
 </script>
 
-<svelte:head>
-    <title>{data.post.title} — Pokume Kachi</title>
-    {#if data.post.description}
-        <meta name="description" content={data.post.description} />
-    {/if}
-</svelte:head>
-
 <article>
     <header>
         <hgroup>
-            <h1>{data.post.title}</h1>
+            <h1>{data.post.description}</h1>
             <p>
                 {#if data.post.date}
                     <small>
@@ -35,10 +28,6 @@
                             {formatDate(data.post.date)}
                         </time>
                     </small>
-                {/if}
-                {#if data.post.description}
-                    {data.post.date ? "—" : ""}
-                    {data.post.description}
                 {/if}
             </p>
         </hgroup>

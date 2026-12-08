@@ -47,7 +47,7 @@
             target="_blank"
             rel="noopener noreferrer"
         >
-            Open in new tab
+            ⇱ Open in new tab
         </a>
 
         <iframe
