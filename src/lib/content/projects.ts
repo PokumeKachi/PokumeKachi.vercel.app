@@ -1,4 +1,4 @@
-import { PATH_TITLES } from "./sitemap";
+import { ROUTE_BRAND_HEADER } from "./sitemap";
 
 export type Project = {
     slug: string;
@@ -11,13 +11,13 @@ export const projects: Project[] = [
     {
         slug: "ybiau",
         name: "ybiau",
-        title: PATH_TITLES["/projects/ybiau"],
+        title: ROUTE_BRAND_HEADER["/projects/ybiau"],
         url: "https://ybiau.vercel.app",
     },
     {
         slug: "loimon",
         name: "Lối Mòn",
-        title: PATH_TITLES["/projects/loimon"],
+        title: ROUTE_BRAND_HEADER["/projects/loimon"],
         url: "https://loimon.vercel.app",
     },
 ];

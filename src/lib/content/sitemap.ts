@@ -1,15 +1,15 @@
-export const PATH_TITLES: Record<string, string> = {
-  "/": "Pokume Kachi.",
+export const NAVBAR_LINKS = [
+  ["Home", "/"],
+  ["Projects", "/projects"],
+  ["Blog", "/blog"],
+  ["Contact", "/contact"],
+] as const;
+
+export const ROUTE_BRAND_HEADER: Record<string, string> = {
+  "/": "Student and programmer. Based in Vietnam.",
   "/projects": "Products, delivered.",
   "/blog": "Personal life, updated.",
   "/contact": "Communication, simplified.",
   "/projects/loimon": "The optimally distributed knowledge system",
   "/projects/ybiau": "Your Brain In ASCII / UTF-8",
 };
-
-export const HEADER_LINKS = [
-  ["Home", "/"],
-  ["Projects", "/projects"],
-  ["Blog", "/blog"],
-  ["Contact", "/contact"],
-] as const;

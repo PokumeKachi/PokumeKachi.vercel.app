@@ -1,7 +1,3 @@
-<header>
-    <h1>Student and programmer from Vietnam.</h1>
-</header>
-
 <section aria-labelledby="about-title">
     <article>
         <header>
