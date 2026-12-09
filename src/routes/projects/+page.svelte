@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { projects } from "$lib/content/projects";
+    import { projects } from "$lib/content/sitemap";
 </script>
 
 <section aria-label="Project list">
