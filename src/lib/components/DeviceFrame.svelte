@@ -51,13 +51,15 @@
             <button>⇱ Open in new tab</button>
         </a>
 
-        <iframe
-            src={embedUrl.href}
-            title={`Embedded content from ${embedUrl.hostname}`}
-            width="100%"
-            height="720"
-            loading="lazy"
-        ></iframe>
+        <article>
+            <iframe
+                src={embedUrl.href}
+                title={`Embedded content from ${embedUrl.hostname}`}
+                width="100%"
+                height="720"
+                loading="lazy"
+            ></iframe>
+        </article>
     {:else}
         <p role="alert">Invalid URL. Only HTTP and HTTPS URLs are supported.</p>
     {/if}
