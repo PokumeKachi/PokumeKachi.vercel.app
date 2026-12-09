@@ -35,5 +35,5 @@
 
     {@html data.post.html}
 
-    <footer><a href="/blog">← All posts</a></footer>
+    <footer><a href="/blog"><button>← All posts</button></a></footer>
 </article>

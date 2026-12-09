@@ -46,8 +46,9 @@
             href={embedUrl.href}
             target="_blank"
             rel="noopener noreferrer"
+            class="container"
         >
-            ⇱ Open in new tab
+            <button>⇱ Open in new tab</button>
         </a>
 
         <iframe
