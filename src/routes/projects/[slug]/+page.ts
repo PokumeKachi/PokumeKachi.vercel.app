@@ -1,7 +1,6 @@
 import { error } from "@sveltejs/kit";
 
 import {
-    // getProject,
     projects,
 } from "$lib/content/sitemap";
 
