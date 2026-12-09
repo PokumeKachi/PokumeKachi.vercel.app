@@ -7,6 +7,6 @@
         <header>
             <h4 id="about-title">{mainHeader}</h4>
         </header>
-        <p>{subtext}</p>
+        <p style="white-space: pre-line">{subtext}</p>
     </article>
 </section>
