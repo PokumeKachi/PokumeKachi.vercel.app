@@ -1,10 +1,12 @@
+<script lang="ts">
+    import { mainHeader, subtext } from "$lib/content/homepage";
+</script>
+
 <section aria-labelledby="about-title">
     <article>
         <header>
-            <h2 id="about-title">About</h2>
+            <h4 id="about-title">{mainHeader}</h4>
         </header>
-        <p>
-        I build stuff.
-        </p>
+        <p>{subtext}</p>
     </article>
 </section>
