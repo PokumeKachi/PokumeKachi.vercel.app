@@ -1,5 +1,4 @@
 <script lang="ts">
-    import { fade } from "svelte/transition";
     import { page } from "$app/state";
     import { NAVBAR_LINKS, ROUTE_BRAND_HEADER } from "$lib/content/sitemap";
 
